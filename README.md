@@ -1,4 +1,4 @@
-<a href="https://knot-tau.vercel.app"><img src="images/banner.svg" width="100%" alt="KNOT. Campus email goes in, one live events feed comes out. See what's on, who's going, and join them."></a>
+<a href="https://knot-tau.vercel.app"><picture><source media="(max-width: 640px)" srcset="images/banner-phone.svg"><img src="images/banner.svg" width="100%" alt="KNOT, live at IIT Gandhinagar. AI reads the campus inbox, finds the events and shows students who's going."></picture></a>
 
 # KNOT: everything happening on campus, in one app
 
